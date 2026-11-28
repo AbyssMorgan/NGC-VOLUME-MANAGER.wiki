@@ -12,7 +12,7 @@ Use menu option **V11**.
 --volume-get-list [--json]
 ```
 
-- `--json` — output the list as JSON.
+- `--json` - output the list as JSON.
 
 Example:
 

@@ -14,8 +14,8 @@ Select a volume and confirm or cancel the validation operation.
 --volume-validate-files <volume_id> [--validate-full]
 ```
 
-- `volume_id` — ID of the volume to validate.
-- `--validate-full` — perform a full validation instead of the standard validation.
+- `volume_id` - ID of the volume to validate.
+- `--validate-full` - perform a full validation instead of the standard validation.
 
 Example:
 

@@ -12,8 +12,8 @@ This tool is available only in cli mode.
 --volume-get-path <volume_id> [--json]
 ```
 
-- `volume_id` — ID of the registered volume.
-- `--json` — output the result as JSON.
+- `volume_id` - ID of the registered volume.
+- `--json` - output the result as JSON.
 
 Example:
 

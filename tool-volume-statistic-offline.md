@@ -12,8 +12,8 @@ Use menu option **V9**.
 --volume-statistic-offline <volume_id> [--json]
 ```
 
-- `volume_id` — ID of the registered volume.
-- `--json` — output the result as JSON.
+- `volume_id` - ID of the registered volume.
+- `--json` - output the result as JSON.
 
 Example:
 

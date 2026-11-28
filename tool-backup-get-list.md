@@ -12,7 +12,7 @@ Use menu option **B6**.
 --backup-get-list [--json]
 ```
 
-- `--json` — output the list as JSON.
+- `--json` - output the list as JSON.
 
 Example:
 

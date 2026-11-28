@@ -17,8 +17,8 @@ Use menu option **V6**.
 --volume-data-copy <source_volume_id> <destination_volume_id> [--include <file>] [--exclude <file>] 
 ```
 
-- `--include <file>` — use a custom include-list file.
-- `--exclude <file>` — use a custom exclude-list file.
+- `--include <file>` - use a custom include-list file.
+- `--exclude <file>` - use a custom exclude-list file.
 
 Example:
 

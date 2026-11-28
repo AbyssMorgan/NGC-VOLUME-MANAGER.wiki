@@ -14,8 +14,8 @@ Select a backup profile and enter a destination URL.
 --backup-send-status <backup_name|auto> <url>
 ```
 
-- `backup_name|auto` — profile name or `auto` for automatic selection.
-- `url` — destination HTTP/HTTPS endpoint.
+- `backup_name|auto` - profile name or `auto` for automatic selection.
+- `url` - destination HTTP/HTTPS endpoint.
 
 Example:
 

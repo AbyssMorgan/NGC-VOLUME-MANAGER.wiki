@@ -12,8 +12,8 @@ This tool is available only in cli mode.
 --volume-identify <path> [--json]
 ```
 
-- `path` — folder or volume path to identify.
-- `--json` — output the detected information as JSON.
+- `path` - folder or volume path to identify.
+- `--json` - output the detected information as JSON.
 
 Example:
 

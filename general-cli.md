@@ -10,9 +10,9 @@ NGC Volume Manager can be run as a command-line program on Windows, Linux, and m
 --<tool-command> [arguments]
 ```
 
-- `--interactive` — start the interactive menu.
-- `--help` — print registered CLI commands and argument syntax.
-- `--json` — request JSON output where supported.
+- `--interactive` - start the interactive menu.
+- `--help` - print registered CLI commands and argument syntax.
+- `--json` - request JSON output where supported.
 
 Arguments containing spaces should be quoted according to the operating system shell.
 
@@ -58,9 +58,9 @@ The global `--json` switch is detected in addition to tool-specific `[--json]` a
 
 ## Argument notation
 
-- `<value>` — required value.
-- `[value]` — optional value.
-- `a\|b` — alternative value.
-- `--option value` — named option followed by its value.
+- `<value>` - required value.
+- `[value]` - optional value.
+- `a\|b` - alternative value.
+- `--option value` - named option followed by its value.
 
 Use `--help` to print the commands registered by the active build.

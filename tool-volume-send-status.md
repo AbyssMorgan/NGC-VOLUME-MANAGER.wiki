@@ -14,9 +14,9 @@ Select a volume, enter the destination URL, and send the status.
 --volume-send-status <volume_id|auto> <url> [--json]
 ```
 
-- `volume_id|auto` — volume ID, or `auto` to detect it.
-- `url` — destination HTTP/HTTPS endpoint.
-- `--json` — return the status in JSON where supported.
+- `volume_id|auto` - volume ID, or `auto` to detect it.
+- `url` - destination HTTP/HTTPS endpoint.
+- `--json` - return the status in JSON where supported.
 
 Example:
 

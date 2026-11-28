@@ -14,7 +14,7 @@ The list shows each operation name and type.
 --get-operations-list [--json]
 ```
 
-- `--json` — output operation records as JSON.
+- `--json` - output operation records as JSON.
 
 Example:
 
