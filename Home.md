@@ -10,9 +10,9 @@ Console volume and backup manager for Windows, Linux, and macOS.
 
 ## General tools
 
-- [Abort Operation](tool-abort-operation.md)
-- [Edit Config](tool-edit-config.md)
-- [Get Operations List](tool-get-operations-list.md)
+- [Abort Operation](tool-general-abort-operation.md)
+- [Edit Config](tool-general-edit-config.md)
+- [Get Operations List](tool-general-get-operations-list.md)
 
 ## Volume tools
 
