@@ -8,6 +8,11 @@
 
 #### Linux
 
+1. Install PHP for you distribution
+2. Download ``NGC-VOLUME-MANAGER-v?.?.?-PHP-?.?.ngcp``
+3. Add executable permission via chmod +x ``NGC-VOLUME-MANAGER-v?.?.?-PHP-?.?.ngcp``
+4. Run ``NGC-VOLUME-MANAGER-v?.?.?-PHP-?.?.ngcp``
+
 This guide describes the installation of PHP 8.6 CLI with the following extensions:
 
 - `php8.6-cli`
