@@ -5,6 +5,7 @@
 1. Install the Microsoft Visual C++ Redistributable for Visual Studio 2019 if it is not already installed.
 2. Install [NGC-UTILITIES](https://github.com/AbyssMorgan/NGC-TOOLKIT/releases) once.
 3. Install [NGC-TOOLKIT](https://github.com/AbyssMorgan/NGC-TOOLKIT/releases)
+4. Download and run ``NGC-VOLUME-MANAGER-v?.?.?-PHP-?.?.ngcp``
 
 #### Linux
 
