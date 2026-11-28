@@ -5,14 +5,14 @@
 1. Install the Microsoft Visual C++ Redistributable for Visual Studio 2019 if it is not already installed.
 2. Install [NGC-UTILITIES](https://github.com/AbyssMorgan/NGC-TOOLKIT/releases) once.
 3. Install [NGC-TOOLKIT](https://github.com/AbyssMorgan/NGC-TOOLKIT/releases)
-4. Download and run ``NGC-VOLUME-MANAGER-v?.?.?-PHP-?.?.ngcp``
+4. Download and run ``NGC-VOLUME-MANAGER-v2.8.0-PHP-8.6.ngcp``
 
 #### Linux
 
 1. Install PHP for you distribution
-2. Download ``NGC-VOLUME-MANAGER-v?.?.?-PHP-?.?.ngcp``
-3. Add executable permission via chmod +x ``NGC-VOLUME-MANAGER-v?.?.?-PHP-?.?.ngcp``
-4. Run ``NGC-VOLUME-MANAGER-v?.?.?-PHP-?.?.ngcp``
+2. Download ``NGC-VOLUME-MANAGER-v2.8.0-PHP-8.6.ngcp``
+3. Add executable permission via chmod +x ``NGC-VOLUME-MANAGER-v2.8.0-PHP-8.6.ngcp``
+4. Run ``NGC-VOLUME-MANAGER-v2.8.0-PHP-8.6.ngcp``
 
 This guide describes the installation of PHP 8.6 CLI with the following extensions:
 
