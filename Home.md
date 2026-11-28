@@ -1,6 +1,6 @@
 # NGC Volume Manager
 
-Console volume and backup manager for Windows, Linux, and macOS.
+Console volume and backup manager for Windows / Linux / MacOS.
 
 ## Main documentation
 

@@ -13,6 +13,7 @@ The editor lists existing profiles with numeric IDs.
 - A profile marked `[Hidden]` is hidden from normal profile selection menus.
 - A profile marked `[Invalid]` does not pass backup-configuration validation.
 - Enter `+` to create a new profile.
+- Enter `-` to delete a profile.
 - Enter `#` to leave the profile editor.
 
 ### Creating a profile

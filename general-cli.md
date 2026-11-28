@@ -1,6 +1,6 @@
 # CLI Syntax
 
-NGC Volume Manager can be run as a command-line program on Windows, Linux, and macOS.
+NGC Volume Manager can be run as a command-line program on Windows / Linux / MacOS.
 
 ## Global commands
 
