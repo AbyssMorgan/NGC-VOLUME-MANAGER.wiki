@@ -5,14 +5,14 @@
 1. Install the Microsoft Visual C++ Redistributable for Visual Studio 2019 if it is not already installed.
 2. Install [NGC-UTILITIES](https://github.com/AbyssMorgan/NGC-TOOLKIT/releases) once.
 3. Install [NGC-TOOLKIT](https://github.com/AbyssMorgan/NGC-TOOLKIT/releases)
-4. Download and run ``NGC-VOLUME-MANAGER-v2.8.0-PHP-8.6.ngcp``
+4. Download and run ``NGC-VOLUME-MANAGER-v2.8.1-PHP-8.6.ngcp``
 
 #### Linux
 
 1. Install PHP for you distribution
-2. Download ``NGC-VOLUME-MANAGER-v2.8.0-PHP-8.6.ngcp``
-3. Add executable permission via chmod +x ``NGC-VOLUME-MANAGER-v2.8.0-PHP-8.6.ngcp``
-4. Run ``NGC-VOLUME-MANAGER-v2.8.0-PHP-8.6.ngcp``
+2. Download ``NGC-VOLUME-MANAGER-v2.8.1-PHP-8.6.ngcp``
+3. Add executable permission via chmod +x ``NGC-VOLUME-MANAGER-v2.8.1-PHP-8.6.ngcp``
+4. Run ``NGC-VOLUME-MANAGER-v2.8.1-PHP-8.6.ngcp``
 
 This guide describes the installation of PHP 8.6 CLI with the following extensions:
 
@@ -222,73 +222,7 @@ php -m
 
 ---
 
-## 6. Installation verification
-
-After installation, check the interpreter version regardless of the distribution:
-
-```bash
-php -v
-```
-
-The expected result should indicate PHP 8.6.x.
-
-### Check the required extensions
-
-```bash
-php -m
-```
-
-You can also check all required extensions with one command:
-
-```bash
-php -r '
-$extensions = [
-    "mbstring",
-    "readline",
-    "curl",
-    "sqlite3",
-    "fileinfo"
-];
-
-foreach ($extensions as $extension) {
-    printf(
-        "%-12s %s\n",
-        $extension,
-        extension_loaded($extension) ? "OK" : "MISSING"
-    );
-}
-'
-```
-
-Expected result:
-
-```text
-mbstring     OK
-readline     OK
-curl         OK
-sqlite3      OK
-fileinfo     OK
-```
-
-### Check SQLite availability
-
-```bash
-php -r '
-var_dump(extension_loaded("sqlite3"));
-var_dump(class_exists("SQLite3"));
-'
-```
-
-Expected result:
-
-```text
-bool(true)
-bool(true)
-```
-
----
-
-## 7. Summary
+## 6. Summary
 
 | Distribution | Package manager | PHP package |
 |---|---|---|

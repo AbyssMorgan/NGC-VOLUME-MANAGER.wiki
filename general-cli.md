@@ -60,7 +60,7 @@ The global `--json` switch is detected in addition to tool-specific `[--json]` a
 
 - `<value>` - required value.
 - `[value]` - optional value.
-- `a\|b` - alternative value.
+- `a|b` - alternative value.
 - `--option value` - named option followed by its value.
 
 Use `--help` to print the commands registered by the active build.
