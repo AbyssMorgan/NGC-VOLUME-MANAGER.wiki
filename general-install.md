@@ -3,13 +3,12 @@
 #### Windows
 
 1. Install the Microsoft Visual C++ Redistributable for Visual Studio 2019 if it is not already installed.
-2. Install [NGC-UTILITIES](https://github.com/AbyssMorgan/NGC-TOOLKIT/releases) once.
-3. Install [NGC-TOOLKIT](https://github.com/AbyssMorgan/NGC-TOOLKIT/releases)
-4. Download and run ``NGC-VOLUME-MANAGER-v2.8.1-PHP-8.6.ngcp``
+2. Install [NGC-UTILITIES v1.5.0](https://drive.google.com/file/d/1gEuVbLzm7Q-xzk6vFL-pF49Hc4Qul32v/view) once.
+3. Download and run ``NGC-VOLUME-MANAGER-v2.8.1-PHP-8.6.ngcp``
 
 #### Linux
 
-1. Install PHP for you distribution
+1. Install PHP for you distribution (8.4 - 8.6)
 2. Download ``NGC-VOLUME-MANAGER-v2.8.1-PHP-8.6.ngcp``
 3. Add executable permission via chmod +x ``NGC-VOLUME-MANAGER-v2.8.1-PHP-8.6.ngcp``
 4. Run ``NGC-VOLUME-MANAGER-v2.8.1-PHP-8.6.ngcp``
