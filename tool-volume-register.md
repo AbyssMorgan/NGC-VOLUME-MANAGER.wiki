@@ -6,7 +6,8 @@ Registers a folder or storage volume with NGC Volume Manager.
 
 Use menu option **V1**.
 
-Enter a disk or folder path, then provide:
+Enter a disk or folder path, then provide config.
+
 When you use folder you can have only one folder level, and you can't combine folder + same disk.
 
 Example:
