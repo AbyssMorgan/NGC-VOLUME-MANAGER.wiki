@@ -21,6 +21,7 @@ This guide describes the installation of PHP 8.6 CLI with the following extensio
 - `php8.6-curl`
 - `php8.6-sqlite3`
 - `php8.6-fileinfo`
+- `php8.6-intl`
 
 > **Note:** Package names vary by distribution. Some extensions, such as `fileinfo` and `readline`, are included in other packages and do not require a separate package installation.
 
@@ -60,7 +61,8 @@ sudo apt install -y \
     php8.6-mbstring \
     php8.6-readline \
     php8.6-curl \
-    php8.6-sqlite3
+    php8.6-sqlite3 \
+    php8.6-intl
 ```
 
 The `fileinfo` extension is included in `php8.6-common`.
@@ -94,7 +96,8 @@ sudo apt install -y \
     php8.6-mbstring \
     php8.6-readline \
     php8.6-curl \
-    php8.6-sqlite3
+    php8.6-sqlite3 \
+    php8.6-intl
 ```
 
 The `fileinfo` extension is included in `php8.6-common`.
@@ -113,7 +116,8 @@ sudo dnf install -y \
     php-common \
     php-mbstring \
     php-curl \
-    php-sqlite3
+    php-sqlite3 \
+    php8.6-intl
 ```
 
 Mapping of the required packages:
@@ -122,6 +126,7 @@ Mapping of the required packages:
 |---|---|
 | php8.6-cli | php-cli |
 | php8.6-mbstring | php-mbstring |
+| php8.6-intl | php-intl |
 | php8.6-readline | php-cli |
 | php8.6-curl | php-curl |
 | php8.6-sqlite3 | php-sqlite3 |
