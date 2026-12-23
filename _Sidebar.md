@@ -27,6 +27,7 @@
 - [Volume Get List](tool-volume-get-list)
 - [Volume Get Path](tool-volume-get-path)
 - [Volume Identify](tool-volume-identify)
+- [Volume List Files](tool-volume-list-files)
 - [Volume Cleanup Trash](tool-volume-cleanup-trash)
 
 ## Backup tools

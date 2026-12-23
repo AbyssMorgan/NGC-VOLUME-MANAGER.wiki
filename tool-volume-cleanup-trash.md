@@ -8,10 +8,11 @@ Permanently deletes old files from the `.Trash` folder of a volume.
 
 Use menu option **V12**.
 
-Enter the retention period in days. The cleanup starts immediately and covers **all connected registered volumes**. There is no volume selection and no confirmation.
+Enter the retention period in days. The cleanup covers **all connected registered volumes** and does not offer volume selection.
 
 - Enter `0` to delete nothing.
 - Enter `#` to cancel.
+- Confirm startup with `Y`. Answer `N` to cancel and return to the tool menu.
 
 To clean a single volume, use the CLI command with its volume ID.
 

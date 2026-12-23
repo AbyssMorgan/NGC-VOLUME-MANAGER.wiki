@@ -47,8 +47,8 @@ Always validate the source first, then make the backup:
 The same from the command line on Linux:
 
 ```bash
-./NGC-VOLUME-MANAGER-v2.8.1-PHP-8.6.ngcp --volume-validate-files <source_volume_id>
-./NGC-VOLUME-MANAGER-v2.8.1-PHP-8.6.ngcp --backup-make Photos
+./NGC-VOLUME-MANAGER-v2.8.2-PHP-8.6.ngcp --volume-validate-files <source_volume_id>
+./NGC-VOLUME-MANAGER-v2.8.2-PHP-8.6.ngcp --backup-make Photos
 ```
 
 Use `--volume-get-list` to find the volume ID.

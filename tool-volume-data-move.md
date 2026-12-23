@@ -11,8 +11,9 @@ Use menu option **V7**.
 1. Select the source volume.
 2. Select the destination volume.
 3. Choose whether to use custom `include.lst` and `exclude.lst` files. If you answer `N`, the lists from the source `.Volume` folder are used when they exist.
+4. Confirm startup with `Y`. Answer `N` to cancel and return to the tool menu.
 
-> **Warning:** The operation starts right after the last answer. There is no confirmation step.
+> **Note:** The operation does not start until the confirmation is accepted.
 
 ## Behavior
 

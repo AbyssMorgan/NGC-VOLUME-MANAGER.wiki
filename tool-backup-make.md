@@ -2,7 +2,7 @@
 
 Makes the destination volumes match the source volumes of a backup profile.
 
-> **Warning:** This is a synchronization, not an archive. Files that are no longer recorded on the source are moved to `.Trash` on the destination. There is no confirmation before this step.
+> **Warning:** This is a synchronization, not an archive. Files that are no longer recorded on the source are moved to `.Trash` on the destination.
 
 ## Before you start
 
@@ -26,7 +26,7 @@ The options are described in [Backup Edit Config](tool-backup-edit-config).
 
 ## Interactive
 
-Use menu option **B2** and select a backup profile. The backup starts immediately. Enter `#` instead of a profile to cancel.
+Use menu option **B2** and select a backup profile. Confirm startup with `Y`. Answer `N` to cancel and return to the tool menu. Enter `#` instead of a profile to cancel.
 
 ## CLI
 

@@ -6,15 +6,15 @@ Each release contains a separate file for every supported PHP version. The file 
 
 | Installed PHP | File to download |
 |---|---|
-| 8.4 | `NGC-VOLUME-MANAGER-v2.8.1-PHP-8.4.ngcp` |
-| 8.5 | `NGC-VOLUME-MANAGER-v2.8.1-PHP-8.5.ngcp` |
-| 8.6 | `NGC-VOLUME-MANAGER-v2.8.1-PHP-8.6.ngcp` |
+| 8.4 | `NGC-VOLUME-MANAGER-v2.8.2-PHP-8.4.ngcp` |
+| 8.5 | `NGC-VOLUME-MANAGER-v2.8.2-PHP-8.5.ngcp` |
+| 8.6 | `NGC-VOLUME-MANAGER-v2.8.2-PHP-8.6.ngcp` |
 
 #### Windows
 
 1. Install the Microsoft Visual C++ Redistributable for Visual Studio 2019 if it is not already installed.
 2. Install [NGC-UTILITIES v1.5.0](https://drive.google.com/file/d/1gEuVbLzm7Q-xzk6vFL-pF49Hc4Qul32v/view) once.
-3. Download and run `NGC-VOLUME-MANAGER-v2.8.1-PHP-8.6.ngcp`.
+3. Download and run `NGC-VOLUME-MANAGER-v2.8.2-PHP-8.6.ngcp`.
 
 #### Linux
 
@@ -23,8 +23,8 @@ Each release contains a separate file for every supported PHP version. The file 
 3. Make it executable and run it. Example for PHP 8.6:
 
 ```bash
-chmod +x NGC-VOLUME-MANAGER-v2.8.1-PHP-8.6.ngcp
-./NGC-VOLUME-MANAGER-v2.8.1-PHP-8.6.ngcp
+chmod +x NGC-VOLUME-MANAGER-v2.8.2-PHP-8.6.ngcp
+./NGC-VOLUME-MANAGER-v2.8.2-PHP-8.6.ngcp
 ```
 
 After installation, continue with [Quick start](general-quick-start).
