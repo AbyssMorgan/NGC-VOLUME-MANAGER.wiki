@@ -16,14 +16,14 @@ Use menu option **G2**. The editor displays the current values, prompts for a co
 | `01` | Logs folder | Select or enter an existing directory. The directory is used for event and error log files. | Platform-dependent; defaults to the application's local log location. |
 | `02` | Volume info folder | Select or enter a directory for cached and registered volume information. | `PATH_VOLUME_INFO` defaults to `<app data>/VolumeInfo`. |
 | `03` | Write buffer size | Enter a byte size from **4 KiB** to **8 MiB**. Values outside the range are rejected with `Value must be in range`. | **64 KiB**. |
-| `04` | HTTP version | Select one numeric HTTP option: `0` = HTTP 1.0, `1` = HTTP 1.1, `2` = HTTP 2.0. HTTP 3.0 is reserved in the dictionary and currently not enabled. | HTTP 1.1. |
+| `04` | HTTP version | Select one numeric HTTP option: `1` = HTTP 1.0, `2` = HTTP 1.1, `3` = HTTP 2.0, `30` = HTTP 3.0 | HTTP 1.1. |
 | `05` | Logs clean after days | Enter an integer number of days. | `0` disables automatic log cleanup. |
 | `T1` | Logs events | Confirm `Y` or `N` to enable or disable event logging. | Enabled. |
 | `T2` | Logs errors | Confirm `Y` or `N` to enable or disable error logging. | Enabled. |
 | `T3` | Open events log | Confirm `Y` or `N` to open the event log after an interactive operation finishes. | Disabled. |
 | `T4` | Open errors log | Confirm `Y` or `N` to open the error log after an interactive operation finishes. | Enabled. |
 
-## Linux-only settings
+## Linux/MacOS settings
 
 | ID | Setting | Accepted value / editor behavior | Special value |
 |---|---|---|---|

@@ -2,19 +2,29 @@
 
 Moves data from one registered volume to another.
 
+The file list comes from the source integrity database. Run [Volume Validate Files](tool-volume-validate-files) on the source first, otherwise new files are skipped.
+
 ## Interactive
 
 Use menu option **V7**.
 
 1. Select the source volume.
 2. Select the destination volume.
-3. Choose whether to use custom `include.lst` and `exclude.lst` files.
-4. Confirm the operation.
+3. Choose whether to use custom `include.lst` and `exclude.lst` files. If you answer `N`, the lists from the source `.Volume` folder are used when they exist.
+
+> **Warning:** The operation starts right after the last answer. There is no confirmation step.
+
+## Behavior
+
+- Both volumes must use the same hash algorithm.
+- Every copied file is verified by checksum.
+- Files that already exist on the destination are not overwritten. They are reported as errors.
+- After a successful copy, the original is moved to `.Trash` on the **source** volume. Space on the source is not freed until the trash is cleaned. See [Volume Cleanup Trash](tool-volume-cleanup-trash).
 
 ## CLI
 
 ```text
---volume-data-move <source_volume_id> <destination_volume_id> [--include <file>] [--exclude <file>] 
+--volume-data-move <source_volume_id> <destination_volume_id> [--include <file>] [--exclude <file>]
 ```
 
 - `--include <file>` - use a custom include-list file.

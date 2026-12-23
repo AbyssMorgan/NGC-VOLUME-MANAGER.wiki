@@ -1,12 +1,19 @@
 # Volume Cleanup Trash
 
-Removes old files from the volume trash directory.
+Permanently deletes old files from the `.Trash` folder of a volume.
+
+> **Warning:** Deleted files cannot be restored by the program.
 
 ## Interactive
 
 Use menu option **V12**.
 
-Select a volume and enter the retention period in days.
+Enter the retention period in days. The cleanup starts immediately and covers **all connected registered volumes**. There is no volume selection and no confirmation.
+
+- Enter `0` to delete nothing.
+- Enter `#` to cancel.
+
+To clean a single volume, use the CLI command with its volume ID.
 
 ## CLI
 
@@ -14,12 +21,14 @@ Select a volume and enter the retention period in days.
 --volume-cleanup-trash <volume_id|auto> [days] [--json]
 ```
 
-- `volume_id|auto` - volume ID or `auto` for automatic detection.
-- `days` - minimum file age before removal. The configured value may be used when omitted.
+- `volume_id` - clean one volume.
+- `auto` - clean **all** connected registered volumes. Not supported together with `--json`.
+- `days` - minimum age of a trash folder before removal. When omitted, each volume uses its own **Trash clean after days** setting.
 - `--json` - output the result as JSON.
 
-Example:
+Examples:
 
 ```text
+--volume-cleanup-trash 5F03-9B4E-F005-8A1D-652F-13D6-1237-5A5B 30
 --volume-cleanup-trash auto 30
 ```

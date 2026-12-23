@@ -1,17 +1,33 @@
 # Installation
 
+Download the program from the [Releases](https://github.com/AbyssMorgan/NGC-VOLUME-MANAGER/releases) page.
+
+Each release contains a separate file for every supported PHP version. The file must match the installed PHP version exactly, otherwise the program exits with `Program must be run via PHP <version> CLI`.
+
+| Installed PHP | File to download |
+|---|---|
+| 8.4 | `NGC-VOLUME-MANAGER-v2.8.1-PHP-8.4.ngcp` |
+| 8.5 | `NGC-VOLUME-MANAGER-v2.8.1-PHP-8.5.ngcp` |
+| 8.6 | `NGC-VOLUME-MANAGER-v2.8.1-PHP-8.6.ngcp` |
+
 #### Windows
 
 1. Install the Microsoft Visual C++ Redistributable for Visual Studio 2019 if it is not already installed.
 2. Install [NGC-UTILITIES v1.5.0](https://drive.google.com/file/d/1gEuVbLzm7Q-xzk6vFL-pF49Hc4Qul32v/view) once.
-3. Download and run ``NGC-VOLUME-MANAGER-v2.8.1-PHP-8.6.ngcp``
+3. Download and run `NGC-VOLUME-MANAGER-v2.8.1-PHP-8.6.ngcp`.
 
 #### Linux
 
-1. Install PHP for you distribution (8.4 - 8.6)
-2. Download ``NGC-VOLUME-MANAGER-v2.8.1-PHP-8.6.ngcp``
-3. Add executable permission via chmod +x ``NGC-VOLUME-MANAGER-v2.8.1-PHP-8.6.ngcp``
-4. Run ``NGC-VOLUME-MANAGER-v2.8.1-PHP-8.6.ngcp``
+1. Install PHP for your distribution (see the sections below) and check the version with `php -v`.
+2. Download the file that matches your PHP version.
+3. Make it executable and run it. Example for PHP 8.6:
+
+```bash
+chmod +x NGC-VOLUME-MANAGER-v2.8.1-PHP-8.6.ngcp
+./NGC-VOLUME-MANAGER-v2.8.1-PHP-8.6.ngcp
+```
+
+After installation, continue with [Quick start](general-quick-start).
 
 This guide describes the installation of PHP 8.6 CLI with the following extensions:
 
@@ -117,7 +133,7 @@ sudo dnf install -y \
     php-mbstring \
     php-curl \
     php-sqlite3 \
-    php8.6-intl
+    php-intl
 ```
 
 Mapping of the required packages:
@@ -185,7 +201,8 @@ sudo dnf install -y \
     php-common \
     php-mbstring \
     php-curl \
-    php-sqlite3
+    php-sqlite3 \
+    php-intl
 ```
 
 `readline` is provided by the CLI package, while `fileinfo` is provided by `php-common`.

@@ -5,6 +5,7 @@ Console volume and backup manager for Windows / Linux / MacOS.
 ## Main documentation
 
 - [How to install](general-install)
+- [Quick start](general-quick-start)
 - [Basic navigation](general-basic-navigation)
 - [Interactive menu](general-interactive)
 - [CLI syntax](general-cli)

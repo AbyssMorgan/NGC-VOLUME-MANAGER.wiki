@@ -29,12 +29,21 @@ The editor lists existing profiles with numeric IDs.
 |---|---|---|---|
 | `01` | Backup name | Text, 3–64 characters and unique among profile filenames | Renames the `.ini` file and reloads the profile. Windows filename comparison is case-insensitive. |
 | `02` | cURL callback | Valid URL or empty value | Empty value disables callback delivery. |
-| `03` | Mirror mode | `Y` / `N` | Controls mirrored backup behavior. |
-| `04` | Clear empty folders | `Y` / `N` | Removes empty destination folders during applicable backup operations. |
-| `05` | Clear unknown files | `Y` / `N` | Removes unknown destination files during applicable backup operations. |
+| `03` | Mirror mode | `Y` / `N` | See [Mirror mode](#mirror-mode). Default: `Y`. |
+| `04` | Clear empty folders | `Y` / `N` | Removes empty folders from destination volumes at the end of the backup. Default: `Y`. |
+| `05` | Clear unknown files | `Y` / `N` | Moves files that are not recorded in the destination integrity database to `.Trash`. Only folders listed in the destination `folders.lst` are checked. Default: `Y`. |
 | `06` | Hide in selection | `Y` / `N` | Hides the profile from normal selection lists while retaining direct access by name. |
-| `07` | Pause before copy new elements | `Y` / `N` | Enables a confirmation/pause before newly discovered elements are copied. |
+| `07` | Pause before copy new elements | `Y` / `N` | Interactive mode only. The pause happens **after** files have already been moved to `.Trash`. Default: `N`. |
 | `08` | Max allocation size | Byte size; `0` means the whole disk space | Limits the destination allocation available to the backup operation. |
+
+### Mirror mode
+
+| Value | How files are matched | Effect |
+|---|---|---|
+| `Y` | Checksum and path | Every source path is kept, including several copies of the same content. A renamed file is copied again and the old one is moved to `.Trash`. |
+| `N` | Checksum only | Files with identical content are backed up **once**. A file renamed on the source is renamed on the destination without copying. |
+
+Both modes move files that no longer exist on the source to `.Trash`. See [Backup Make](tool-backup-make).
 
 ## Source and destination volume lists
 
